@@ -1,0 +1,10 @@
+bucket_name: sales-etl-project
+
+input_folder: input/
+processed_folder: processed/
+failed_folder: failed/
+
+aws_region: eu-north-1
+
+input_file_prefix: sales_data_
+input_file_extension: .csv
