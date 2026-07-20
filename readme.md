@@ -62,3 +62,15 @@ Docker
 
 CI/CD
 
+Why I designed it this way
+----------------------------------------------------
+Used a config-driven approach to avoid hardcoding values.
+
+Added schema validation before loading data to catch issues early.
+
+Structured the pipeline into RAW → STAGING → MART for maintainability.
+
+Kept Spark transformations modular to improve reusability.
+
+Planned Airflow orchestration to support automated scheduling and monitoring.
+
