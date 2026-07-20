@@ -4,27 +4,8 @@ AWS S3 → Apache Spark → Snowflake → dbt → Airflow
 
 Architecture Diagram:
 ----------------------------------------------------
-CSV Files
-     │
-     ▼
-AWS S3
-     │
-     ▼
-Apache Spark
-(Cleansing & Validation)
-     │
-     ▼
-Snowflake
-(RAW → STAGING → MART)
-     │
-     ▼
-dbt
-(Transformations + Tests)
-     │
-     ▼
-Airflow
-(Orchestration)
-
+CSV Files --> AWS S3 --> Apache Spark (Cleansing & Validation) --> Snowflake (RAW → STAGING → MART) --> dbt (Transformations + Tests) --> Airflow (Orchestration)
+   
 Tech Stack:
 ----------------------------------------------------
 Snowflake
